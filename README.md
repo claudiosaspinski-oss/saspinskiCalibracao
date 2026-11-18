@@ -19,6 +19,8 @@ Repete-se então para o passe seguinte o descrito acima, sendo que a seção cal
 
 Quando todos os passes desejados forem calculados, anota-se os resultados. O programa não imprime ou salva.
 
-Para rodar em linux, digita-se no terminal: *java -jar calibracao.jar*, com o diretório onde está esse arquivo tendo sido previamente selecionado. No windows, pode-se fazer o mesmo no equivalente ao terminal (prompt de comando). Ou simplesmente usar o lado direito do mouse e *abrir como* um aplicativo java.
+Para rodar em linux, digita-se no terminal: *java -jar calibracao.jar*, com o diretório onde está esse arquivo tendo sido previamente selecionado. No windows, pode-se fazer o mesmo no equivalente ao terminal (prompt de comando). Ou simplesmente usar o lado direito do mouse e *abrir como* um aplicativo java. 
+
+**Importante**: Como o programa foi feito originalmente para um applet, e atualizações recentes do java descontinuaram totalmente esse recurso, ele só roda até a versão 25. 
 
 Os arquivos fonte estão em *calibracaoFonte.zip*
