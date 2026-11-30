@@ -1,3 +1,7 @@
+## Download
+
+[Baixar a versão mais recente](https://github.com/claudiosaspinski-oss/saspinskiCalibracao/releases/download/v1.0.0/calibracao.jar)
+
 **Descrição do programa**
 
 
