@@ -27,4 +27,4 @@ Para rodar em linux, digita-se no terminal: *java -jar calibracao.jar*, com o di
 
 **Importante**: Como o programa foi feito originalmente para um applet, e atualizações recentes do java descontinuaram totalmente esse recurso, ele só roda até a versão 25. 
 
-Os arquivos fonte estão em *calibracaoFonte.zip*
+
